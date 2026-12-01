@@ -1,0 +1,41 @@
+# Python environment and caches (recreate with ./install.command)
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Your own settings and run history (created by the app)
+last_run.json
+timing_history.json
+phone_notifications.json
+logs/
+*.log
+
+# Your saved intersections, training data and trained models
+site_profiles/
+training_labels_index.json
+training_runs/
+custom_models/
+
+# Videos, detection/tracking data and results
+input_videos/
+output/
+*.mov
+*.MOV
+*.mp4
+*.MP4
+*.avi
+*.mkv
+*.otdet
+*.ottrk
+*.xlsx
+*_summary_data.json
+*_summary_review.json
+*_gates*.json
+training_labels/
+
+# Model weights: only the default yolov8s.pt is committed. Others
+# (yolov8n.pt, yolov8m.pt) download automatically on first use.
+*.pt
+!yolov8s.pt
+*.mlpackage/
